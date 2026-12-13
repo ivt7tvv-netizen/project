@@ -23,3 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 src/.env
+# Backup files
+backend/app/db/users_backup.db
+server-backup.js
